@@ -1,0 +1,25 @@
+@font-face {
+    font-family: BlackOpsOne;
+    src: url('/CSS/fonts/BlackOpsOne/BlackOpsOne-Regular.ttf');
+}
+body{
+    margin: 0px 0px 0px 0px;
+    background-image: linear-gradient(to right, #3620b6, #22448f, #2563eb);
+
+}
+header{background-color: black;}
+header > h1{
+    margin: 0px 0px 0px 0px;
+    font-weight: 300;
+    font-size: 37pt;
+    font-family: "BlackOpsOne", system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-image: linear-gradient(to bottom, #2177f8, #ae57ff );
+    background-clip: text;
+    color: transparent;
+}
+main div{
+    display: block;
+    border-radius: 4px;
+    background-color: white;
+    width: 500px; height: 500px;
+}
